@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1017042687537",
+    "firebase_url": "https://sportriviaapp-753ec-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "sportriviaapp-753ec",
+    "storage_bucket": "sportriviaapp-753ec.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1017042687537:android:37171e120fdd48339ce710",
+        "android_client_info": {
+          "package_name": "student.projects.sportriviaapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1017042687537-bubcca04l92htnc9hhnkmeajao8gk1h8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "student.projects.sportriviaapp",
+            "certificate_hash": "0bc4dcd2c141c8ab2f9631733d9247dfda8d236b"
+          }
+        },
+        {
+          "client_id": "1017042687537-ko5bhue8l381p5csni12qkqn1k1g0q9n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmecyMOtBinXys5vN5b375Aagc70A4T5c"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1017042687537-ko5bhue8l381p5csni12qkqn1k1g0q9n.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

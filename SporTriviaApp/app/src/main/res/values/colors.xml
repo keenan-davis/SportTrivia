@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFFFF</color>
+    <color name="textColor">#000000</color>
+    <color name="buttonColor">#FF0000</color>
+    <color name="headColor">#FF0000</color>
+    <color name="selectedLanguageBackground">#FF0000</color>
+    <color name="statusBar">#00000000</color>
+    <color name="textColorLink">#007DFFFF</color>
+    <color name="filter_text_default">#000000</color>
+    <color name="filter_text_selected">#FFFFFF</color>
+    <color name="filter_bg_default">#FF0000</color>
+</resources>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/notificationsBanner"
+    android:layout_width="match_parent"
+    android:layout_height="80dp"
+    android:background="@drawable/banner_bg"
+    android:padding="16dp"
+    android:elevation="8dp"
+    android:translationY="-200dp">
+
+    <ImageView
+        android:id="@+id/bannerIcon"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:src="@drawable/ic_trophy"
+        android:layout_alignParentStart="true" />
+
+    <TextView
+        android:id="@+id/bannerTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Congratulations!"
+        android:textSize="18sp"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:layout_toEndOf="@id/bannerIcon"
+        android:layout_marginStart="12dp" />
+
+    <TextView
+        android:id="@+id/bannerMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="You reached 1000 points!"
+        android:textSize="14sp"
+        android:textColor="#DDFFFFFF"
+        android:layout_below="@id/bannerTitle"
+        android:layout_toEndOf="@id/bannerIcon"
+        android:layout_marginStart="12dp" />
+
+</RelativeLayout>

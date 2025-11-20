@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="textColor">#FFFFFF</color>
+    <color name="buttonColor">#DF0000</color>
+    <color name="headColor">#DF0000</color>
+    <color name="selectedLanguageBackground">#DF0000</color>
+    <color name="statusBar">#00000000</color>
+    <color name="textColorLink">#007DFFFF</color>
+    <color name="filter_text_default">#FFFFFF</color>
+    <color name="filter_text_selected">#000000</color>
+    <color name="filter_bg_default">#870000</color>
+</resources>

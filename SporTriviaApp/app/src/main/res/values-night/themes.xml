@@ -1,0 +1,7 @@
+<resources xmlns:android="http://schemas.android.com/apk/res/android">
+    <style name="Base.Theme.SporTriviaApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/buttonColor</item>
+        <item name="android:textColor">@color/textColor</item>
+        <item name="android:windowBackground">@drawable/gradient</item>
+    </style>
+</resources>

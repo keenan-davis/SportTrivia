@@ -1,0 +1,54 @@
+name: Build & Upload Android APK/AAB (SporTrivia)
+
+env:
+    main_project_module: app
+    playstore_name: SporTrivia
+    project_dir: SporTriviaApp
+    repository_name: vcnmb-prog7314-2025-poe-team-sportrivia
+
+on:
+  push:
+    branches:
+      - 'release/**'
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set current date
+        run: echo "date_today=$(date +'%Y-%m-%d')" >> $GITHUB_ENV
+
+      - name: Set repository name
+        run: echo "repository_name=$(echo '${{ github.repository }}' | awk -F '/' '{print $2}')" >> $GITHUB_ENV
+
+      - name: Set Up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+          cache: 'gradle'
+
+      - name: Grant execute permission and build project
+        run: |
+          chmod +x ${{ env.project_dir }}/gradlew
+          cd ${{ env.project_dir }}
+          ./gradlew clean
+          ./gradlew test
+          ./gradlew build
+          ./gradlew ${{ env.main_project_module }}:assembleDebug
+          ./gradlew ${{ env.main_project_module }}:assembleRelease
+          ./gradlew ${{ env.main_project_module }}:bundleRelease
+
+      - name: Upload APK & AAB Artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ env.date_today }} - ${{ env.playstore_name }} - ${{ env.repository_name }} - Builds
+          path: |
+            ${{ env.project_dir }}/${{ env.main_project_module }}/build/outputs/apk/debug/
+            ${{ env.project_dir }}/${{ env.main_project_module }}/build/outputs/apk/release/
+            ${{ env.project_dir }}/${{ env.main_project_module }}/build/outputs/bundle/release/
