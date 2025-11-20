@@ -6,12 +6,12 @@
 
 ## The Team
 
-| Student Number | Name                  | Role
-| -------------- | --------------------- |-----------------------------------------------|
-| ST10284617     | Noah Mikhail de Boer  | Core Backend + Frontend                       |
-| ST10258140     | Taylor Darius Kampher | Multi-Language + Notifications + Part 2 fixer |
-| ST10062241     | Zaraa Isaacs          | Offline Feature + Frontend                    |
-| ST10201316     | Keenan Garth Davis    | REST API Creation + Integration               | 
+| Name                  | Role
+| --------------------- |-----------------------------------------------|
+| Noah Mikhail de Boer  | Core Backend + Frontend                       |
+| Taylor Darius Kampher | Multi-Language + Notifications + Part 2 fixer |
+| Zaraa Isaacs          | Offline Feature + Frontend                    |
+| Keenan Garth Davis    | REST API Creation + Integration               | 
 
 ---
 
